@@ -1,0 +1,8 @@
+.idea
+others
+.tools
+
+### Test ###
+**/src/test
+*.drawio
+.zcode
